@@ -1,66 +1,135 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Retro Játék Kölcsönző
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Laravel webalkalmazás · REST API · Java Swing asztali kliens · MySQL**  
+**Verzió:** 2.4.0
 
-## About Laravel
+A Retro Játék Kölcsönző egy oktatási célú szoftverrendszer, amely régebbi PC-játékok nyilvántartását, keresését, foglalását és kölcsönzésük adminisztrációját támogatja. A felhasználók böngészőből érik el a katalógust, az adminisztráció pedig a webes felületen és a Java asztali kliensen keresztül végezhető.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+A projekt a **Külkergimi szoftverfejlesztő és -tesztelő képzésének vizsgaremekeként** készült. Nem nyilvános, éles kölcsönzési szolgáltatás.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Fő funkciók
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- Játékkatalógus, részletes adatlapok, keresés és szűrés.
+- Regisztráció, bejelentkezés és felhasználói foglalások.
+- Játékok, felhasználók, foglalások és kölcsönzések adminisztrációja.
+- Kölcsönzés átvétele, visszahozatal, játékok inaktiválása.
+- REST API-n keresztül kommunikáló Java asztali adminisztrációs kliens.
 
-## Learning Laravel
+## Technológiák
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+| Terület | Technológia |
+|---|---|
+| Webalkalmazás és API | PHP 8.2+, Laravel 12, Laravel Sanctum |
+| Adatbázis | MySQL / MariaDB |
+| Webes felület | Blade, HTML, CSS, JavaScript |
+| Asztali alkalmazás | Java Swing |
+| Telepítő | Windows EXE |
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## Könyvtárak és fájlok
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+| Elérési út | Tartalom |
+|---|---|
+| `app/` | Laravel kontrollerek, modellek, üzleti logika és konzolparancsok |
+| `routes/web.php` | Weboldal útvonalai |
+| `routes/api.php` | REST API végpontjai |
+| `resources/views/` | Blade nézetek |
+| `public/` | Nyilvános CSS-, JavaScript- és képfájlok |
+| `database/migrations/` | Adatbázistáblák létrehozása és módosításai |
+| `database/seeders/` | Kezdő játékadatok betöltése |
+| `adatbazis/` | Adatbázismodell és kapcsolódó dokumentáció |
+| `java-client/` | Java-forráskód és futtatható JAR |
+| `windows telepito/` | Windows-telepítő EXE |
+| `tests/`, `tesztek/` | Automatizált tesztek és tesztanyagok |
+| `.env.example` | Helyi környezeti beállítások mintája |
 
-## Laravel Sponsors
+## Telepítés és indítás
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+A következő parancsokat a projekt **gyökérkönyvtárában**, az `artisan` és a `composer.json` mellett kell futtatni. Windows alatt használható például a VS Code PowerShell-terminálja.
 
-### Premium Partners
+**Szükséges:** PHP 8.2 vagy újabb, Composer, MySQL/MariaDB (például XAMPP), Node.js és npm. A Java JAR külön indításához Java 17 vagy újabb szükséges.
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+### 1. Függőségek és konfiguráció
 
-## Contributing
+```powershell
+composer install
+npm install
+Copy-Item .env.example .env
+php artisan key:generate
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+A `.env` fájlban állítsd be a helyi adatbázis kapcsolatát. Példa XAMPP-hoz:
 
-## Code of Conduct
+```dotenv
+APP_NAME="Retro Játék Kölcsönző"
+APP_URL=http://127.0.0.1:8001
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=retro_jatek_kolcsonzo
+DB_USERNAME=root
+DB_PASSWORD=
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+A `DB_USERNAME` és `DB_PASSWORD` értéke a saját MySQL-beállításodtól függ. A `retro_jatek_kolcsonzo` nevű üres adatbázist előbb hozd létre phpMyAdminban vagy MySQL-ben. A `.env` fájl nem része a GitHub-repozitóriumnak.
 
-## Security Vulnerabilities
+### 2. Adatbázis előkészítése
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**Új, üres adatbázishoz:**
 
-## License
+```powershell
+php artisan migrate
+php artisan db:seed --class=GameSeeder
+php artisan retro:create-admin
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+A játékbetöltés a `database/seeders/retro_games_1000.csv` fájlból történik. Az adminlétrehozó parancs bekéri a nevet, az e-mail-címet és a jelszót. A korábban elkészített, kibővített játékadatokhoz külön adatfrissítő SQL vagy a megfelelő adatbázismentés szükséges; a seeder önmagában nem állítja vissza a teljes korábbi adatállományt.
+
+Ha egy **meglévő, teljes SQL-adatbázismentést** állítasz vissza, azt külön importáld a phpMyAdminban; ilyenkor ne töltsd be újra ugyanazokat a táblákat migrációval.
+
+### 3. Weboldal és REST API indítása
+
+```powershell
+npm run build
+php artisan optimize:clear
+php artisan serve --host=127.0.0.1 --port=8001
+```
+
+A Laravel szerver futása közben elérhető címek:
+
+- **Weboldal:** http://127.0.0.1:8001
+- **Felhasználói bejelentkezés:** http://127.0.0.1:8001/bejelentkezes
+- **Adminbejelentkezés:** http://127.0.0.1:8001/admin/bejelentkezes
+- **API-ellenőrzés:** http://127.0.0.1:8001/api/ping
+
+Fejlesztés közben a `npm run dev` paranccsal is futtatható a Vite egy második terminálban.
+
+### 4. Java asztali kliens
+
+A Laravel API és a MySQL maradjon elindítva. Új terminálban:
+
+```powershell
+java -jar .\java-client\RetroArcade-v2.4.0.jar
+```
+
+Az asztali kliens alapértelmezett API-címe: `http://127.0.0.1:8001/api`. Az alkalmazásban adminisztrátori fiókkal lehet belépni.
+
+Windows alatt a `windows telepito/Retro_Jatek_Kolcsonzo_Setup_2.4.0.exe` fájlból is telepíthető a kliens. **A telepítő nem telepíti a Laravel szervert és a MySQL-adatbázist.**
+
+## Tesztelés
+
+A Laravel automatizált tesztjei a projekt gyökérkönyvtárából indíthatók:
+
+```powershell
+php artisan test
+```
+
+Az API-kérések ellenőrzésére Postman vagy Insomnia is használható. Az adminisztrátori végpontok hitelesítést igényelnek.
+
+## Megjegyzés
+
+A projekt bemutatási és oktatási célra készült. A játékcímek és megnevezések a megfelelő jogosultakhoz tartoznak; a rendszer nem áll kapcsolatban a játékok kiadóival. Valódi kölcsönzési szolgáltatást nem nyújt.
+
+---
+
+**Vizsgaremek – Külkergimi, szoftverfejlesztő és -tesztelő képzés**  
+**Készítette:** Farkas Tamás
