@@ -1,0 +1,358 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Chakra+Petch:wght@400;500;600;700&display=swap');
+:root{color-scheme:dark;--bg:#07111b;--panel:#0c1c2a;--border:#273b50;--text:#eff6fd;--muted:#a2b1bf;--blue:#1889ff;--orange:#ff9f24;--green:#1fe37d;--red:#ff5658}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#081523,#07111b 35%,#081624);color:var(--text);font-family:'Chakra Petch',Arial,sans-serif;font-size:14px}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1390px,calc(100% - 54px));margin:auto}.visually-hidden{position:absolute;height:1px;width:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Fejléc */
+.site-header{background:#050d18;border-bottom:1px solid #254160;position:relative;z-index:5;box-shadow:0 5px 22px #0005}.nav-bar{min-height:75px;display:flex;align-items:center;gap:20px}.brand{font-size:clamp(18px,2.2vw,28px);font-weight:700;white-space:nowrap;display:flex;align-items:center;gap:12px;letter-spacing:.02em}.brand b{color:var(--orange)}.brand-mark{font-size:34px;filter:drop-shadow(0 3px 0 #1c3653)}.site-nav{display:flex;gap:2px;margin-left:auto;align-self:stretch}.nav-link{display:flex;align-items:center;justify-content:center;padding:0 14px;border-bottom:3px solid transparent;white-space:nowrap;font-size:13px}.nav-link:hover{color:#8bc7ff;border-color:var(--blue)}.account-actions{display:flex;gap:8px;margin-left:6px}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:7px;border:1px solid #39556d;padding:11px 17px;font-weight:700;white-space:nowrap;transition:.2s;min-height:41px}.btn-blue{background:linear-gradient(#198dff,#0569e6);border-color:#419dff;box-shadow:0 0 18px #067dfd44;color:#fff}.btn-blue:hover{filter:brightness(1.13);transform:translateY(-1px)}.btn-outline{background:#071321d9;border-color:#3f6686}.btn-outline:hover{border-color:#58a9f8}.btn-inactive{opacity:.75;cursor:not-allowed;font-size:12px}
+/* Régi látványterv számítógépes fejlécének átemelése */
+.hero{position:relative;overflow:hidden;isolation:isolate;min-height:395px;background:linear-gradient(90deg,#08111e,#121a2b)}.hero-photo{position:absolute;right:0;top:0;bottom:0;width:66%;background:url('../images/retro-hero.jpg') center/cover no-repeat;opacity:.98;z-index:-2}.hero:after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#050c18 0%,#07101feF 25%,#08101e9c 47%,#07101b00 73%),linear-gradient(0deg,#06101b55,transparent 35%)}.hero-inner{min-height:395px;display:flex;align-items:center}.hero-content{max-width:720px;padding:45px 0}.hero-badge{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:#b8d7ef;font-weight:700;display:none}.hero h1{font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(58px,7.2vw,108px);line-height:.88;font-weight:900;letter-spacing:.012em;text-shadow:0 5px 4px #000c;margin:0 0 22px}.hero h1 span{color:var(--orange)}.hero h2{font-size:clamp(16px,2vw,25px);margin:0 0 13px;letter-spacing:-.025em;text-shadow:0 3px 6px #000}.hero p{font-size:16px;line-height:1.5;max-width:560px;color:#e2e9f3;margin:0;text-shadow:0 2px 3px #000}.hero-actions{display:flex;gap:12px;margin-top:20px}.btn-hero{min-width:135px;padding:13px 20px}
+/* Kereső */
+.homepage-body{padding-top:17px}.search-panel{display:grid;grid-template-columns:minmax(220px,2.9fr) minmax(115px,1fr) minmax(115px,.95fr) minmax(90px,.8fr) auto;align-items:end;gap:16px;margin-bottom:20px}.search-input{display:flex;align-items:center;gap:10px;min-height:51px;background:#122335;border:1px solid #3b526a;border-radius:7px;padding:0 16px}.search-icon{font-size:35px;color:#b4c4d9;font-family:Arial,sans-serif;line-height:1}.search-input input{width:100%;border:0;outline:none;background:transparent;color:#f3f7fe;font-size:13px}.search-input:focus-within{border-color:#4fa4ff}.search-input input::placeholder{color:#8296ad}.select-field{display:flex;flex-direction:column;gap:6px;color:#c7d2e0;font-weight:700;font-size:12px}.select-field select{width:100%;min-height:42px;border-radius:6px;border:1px solid #52677f;padding:0 8px;color:#0b1c30;background:#e6eef7;color-scheme:light;max-width:100%}.search-submit{height:44px;min-width:100px;margin-bottom:0}
+/* Három részes blokk */
+.showcase-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,.79fr);gap:16px;align-items:stretch}.panel{background:linear-gradient(145deg,#0e2030,#0a1825);border:1px solid var(--border);border-radius:9px;padding:16px;min-width:0;box-shadow:0 8px 25px #0002}.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.panel-heading h2{font-size:clamp(15px,1.5vw,19px);margin:0;font-weight:700;white-space:nowrap}.panel-heading>a,.section-row>a{color:#48a4ff;font-size:12px;white-space:nowrap}.panel-heading>a:hover,.section-row>a:hover{text-decoration:underline}.panel-emoji{font-size:19px;margin-right:7px}.teaser{padding:11px 0;display:grid;grid-template-columns:70px 1fr;gap:12px;border-top:1px solid #243849;align-items:center}.teaser:first-of-type{border-top:0}.teaser:hover strong{color:#62b8ff}.teaser-thumb{display:block;min-width:0}.teaser .game-cover{height:72px;border-radius:5px}.teaser .cover-title{font-size:9px}.teaser .cover-glyph{font-size:25px}.teaser .cover-tag{display:none}.teaser-copy{min-width:0}.teaser-copy strong{display:block;font-size:12px;line-height:1.4;overflow-wrap:anywhere}.teaser-copy small{display:block;color:var(--muted);margin-top:5px}.text-muted{color:var(--muted)}.featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.featured-card{border:1px solid #314a60;border-radius:9px;padding:8px;background:linear-gradient(#102230,#0a1824);min-width:0;display:flex;flex-direction:column;gap:8px;transition:.18s}.featured-card:hover,.highlight-card:hover,.catalog-card:hover{border-color:#518dc2;transform:translateY(-2px)}.featured-card>.game-cover{height:168px}.featured-card strong{line-height:1.2;font-size:13px;min-height:32px;overflow-wrap:anywhere}.featured-card small{color:#b1c1d2;min-height:15px;font-size:11px}.status{display:inline-flex;align-items:center;justify-content:center;border-radius:7px;font-weight:800;font-size:11px;padding:8px 7px;line-height:1.2;max-width:100%}.status.available{background:#17dc79;color:#052119}.status.loaned{background:#fd5353;color:#20080a}.detail-button{display:inline-block;text-align:center;padding:7px 8px;border:1px solid #2c5064;border-radius:5px;font-size:11px;color:#daeaff}.genre-row{display:flex;align-items:center;gap:8px;min-height:43px;border-top:1px solid #223748}.genre-row:hover .genre-name{color:#69b8ff}.genre-icon{background:#1468cb;border-radius:6px;width:27px;height:27px;display:grid;place-items:center;flex-shrink:0;font-size:14px}.genre-row:nth-child(3n) .genre-icon{background:#732cbf}.genre-row:nth-child(4n) .genre-icon{background:#167744}.genre-row:nth-child(5n) .genre-icon{background:#b86604}.genre-name{flex:1;line-height:1.2;font-size:12px;overflow-wrap:anywhere}.genre-count{font-size:12px;color:#a5bed2}.chevron{font-size:20px;color:#8db5ce}
+/* Játékborítók: a látványterv saját illusztrációi, a többi játékhoz automatikus borító */
+.game-cover{width:100%;height:160px;position:relative;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate;background:linear-gradient(135deg,#354e65,#0a1827);border:1px solid #20394d}.game-cover img{height:100%;width:100%;object-fit:cover;object-position:center;display:block}.cover-tone-0{background:linear-gradient(135deg,#572c49,#162b55 70%,#08202d)}.cover-tone-1{background:linear-gradient(145deg,#534923,#0d344c 60%,#051523)}.cover-tone-2{background:linear-gradient(145deg,#253b65,#34546b 55%,#071827)}.cover-tone-3{background:linear-gradient(135deg,#784426,#362f44 58%,#051626)}.cover-tone-4{background:linear-gradient(140deg,#253a2a,#276068 60%,#101c31)}.cover-tone-5{background:linear-gradient(140deg,#542938,#482f65 52%,#102431)}.cover-orbit{position:absolute;right:-40px;top:-65px;width:180px;height:180px;border:17px solid #ffffff12;border-radius:45%;transform:rotate(35deg)}.cover-glyph{position:absolute;left:0;right:0;top:12%;text-align:center;font-size:53px;opacity:.6;filter:drop-shadow(0 10px 4px #0007)}.cover-title{position:relative;z-index:1;font-weight:800;text-shadow:0 3px 6px #000c;font-size:clamp(13px,1.45vw,20px);padding:8px 9px;line-height:1.08;overflow-wrap:anywhere}.cover-tag{z-index:1;position:relative;padding:0 10px 8px;font-size:7px;letter-spacing:.1em;color:#d7e2ee}
+/* A gyűjteményből – hat játék */
+.highlights-section{margin-top:24px}.section-row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}.section-row h2{font-size:24px;font-weight:800;margin:0;line-height:1.2}.highlights-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:13px}.highlight-card{display:flex;flex-direction:column;gap:7px;min-width:0;border-radius:9px;border:1px solid #294258;padding:8px;background:#10202f;transition:transform .2s,border-color .2s}.highlight-card .game-cover{height:142px}.highlight-card strong{font-size:12px;line-height:1.25;min-height:31px;overflow-wrap:anywhere}.highlight-card small{color:#b2c0d1;font-size:11px;min-height:29px}.highlight-card .status{margin-top:auto;font-size:10px}
+/* Teljes adatbázis – használható lapozással */
+.catalog-section{border-top:1px solid #263d51;margin-top:46px;padding:35px 0 85px;scroll-margin-top:15px}.catalog-topline{align-items:flex-end;margin-bottom:20px}.catalog-topline h2{font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(34px,4vw,52px);font-weight:800}.section-kicker{color:var(--orange);letter-spacing:.15em;font-size:11px;font-weight:800;margin-bottom:5px}.orange-dot{color:var(--orange)}.catalog-counter{border-left:1px solid #415465;padding-left:22px;display:flex;flex-direction:column;text-align:right}.catalog-counter strong{font-family:'Barlow Condensed',Impact,sans-serif;font-size:38px}.catalog-counter span{color:var(--muted);font-size:11px}.result-bar{color:#b3c6d3;display:flex;align-items:center;justify-content:space-between;margin:12px 0;font-size:12px}.result-bar a{color:#61baff}.catalog-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:15px}.catalog-card{min-width:0;display:flex;flex-direction:column;background:#0e2030;border:1px solid #2b4459;border-radius:9px;overflow:hidden;transition:transform .2s,border-color .2s}.catalog-card .game-cover{height:168px;border-radius:0;border:0;border-bottom:1px solid #283f54}.catalog-card-body{display:flex;flex-direction:column;gap:9px;padding:11px;height:100%}.catalog-card-body small{font-size:11px;color:#99b5c9}.catalog-card-body strong{font-size:13px;line-height:1.35;overflow-wrap:anywhere;min-height:37px}.catalog-card-body .status{margin-top:auto}.catalog-card-body .detail-button{margin-top:2px}.pager{margin-top:25px;display:flex;justify-content:center;align-items:center;gap:20px}.pager a,.pager-disabled{border:1px solid #355068;border-radius:7px;padding:11px 15px;font-size:12px}.pager a:hover{border-color:var(--blue)}.pager-disabled{opacity:.4}.pager>span{font-size:12px}.empty-state{grid-column:1/-1;text-align:center;padding:50px;border:1px dashed #375269;border-radius:8px}.empty-state a{color:#55b4ff}
+/* Adatlap */
+.details-section{padding:40px 0 85px;min-height:65vh}.back-link{color:#79bdff;font-size:13px}.back-link:hover{text-decoration:underline}.details-grid{display:grid;grid-template-columns:minmax(250px,.72fr) minmax(0,1.28fr);gap:45px;max-width:1120px;margin:35px auto 0}.details-poster .game-cover{min-height:470px;height:100%;border:1px solid #385268;border-radius:12px}.details-poster .cover-title{font-size:39px;padding:20px}.details-poster .cover-glyph{font-size:130px}.details-poster .cover-tag{padding:20px;font-size:11px}.details-info h1{font-family:'Barlow Condensed',Impact,sans-serif;font-weight:900;font-size:clamp(37px,5.4vw,69px);line-height:1;overflow-wrap:anywhere;margin:8px 0 20px}.status-big{font-size:14px;padding:11px 15px}.game-facts{margin:28px 0 0;border-top:1px solid #293e51}.game-facts div{display:grid;grid-template-columns:175px 1fr;padding:16px 0;border-bottom:1px solid #293e51;gap:12px}.game-facts dt{color:#91abc0;font-size:13px}.game-facts dd{margin:0;font-weight:700}.detail-copy{margin-top:26px}.detail-copy h2{color:#f3fbff;font-size:17px;margin-bottom:8px}.detail-copy p{color:#b8c9d8;line-height:1.7;white-space:pre-line}.small-note{margin-top:23px;color:#8fa8bd;font-size:12px}
+/* Lábléc */
+.site-footer{background:#050f1a;border-top:1px solid #28425a;padding:22px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:30px;font-size:13px}.footer-row em{color:var(--orange);font-style:normal}.footer-row small{display:block;color:#92a7ba;font-size:11px;margin-top:5px}.footer-center{text-align:center;color:#bdccdb;line-height:1.5}.footer-meta{white-space:nowrap;font-size:11px;color:#6d93b3}
+@media(max-width:1260px){.brand{font-size:20px}.brand-mark{font-size:26px}.nav-link{padding:0 9px}.showcase-grid{grid-template-columns:1fr 1.5fr}.genres-panel{grid-column:1/-1}.genres-panel .genre-row{display:inline-flex;vertical-align:top;width:23%;margin:0 1%;padding-right:5px}.highlights-grid,.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.highlight-card .game-cover{height:200px}.catalog-card .game-cover{height:195px}}
+@media(max-width:900px){.nav-bar{flex-wrap:wrap;padding:12px 0}.site-nav{order:3;width:100%;justify-content:center}.nav-link{padding:12px}.account-actions{margin-left:auto}.hero h1{font-size:clamp(55px,8vw,83px)}.hero-photo{width:76%;opacity:.75}.search-panel{grid-template-columns:repeat(3,minmax(0,1fr))}.search-input{grid-column:1/-1}.search-submit{height:42px}.showcase-grid{grid-template-columns:1fr}.genres-panel{grid-column:auto}.genres-panel .genre-row{width:31%}.featured-card>.game-cover{height:185px}.highlights-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:610px){.wrap{width:calc(100% - 28px)}.nav-bar{gap:9px}.brand{font-size:18px}.brand-mark{font-size:23px}.account-actions{width:100%;justify-content:flex-end}.btn-inactive{font-size:11px;padding:7px 11px;min-height:35px}.site-nav{justify-content:space-around}.hero,.hero-inner{min-height:335px}.hero-photo{width:100%;opacity:.6}.hero:after{background:linear-gradient(90deg,#06101cF3,#07101bbf 60%,#07101b7e)}.hero-content{padding:38px 0}.hero h1{font-size:clamp(54px,11vw,71px)}.hero h2{font-size:17px}.hero p{font-size:13px}.btn-hero{padding:10px;min-width:0;font-size:12px}.search-panel{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.search-input{grid-column:1/-1}.search-submit{width:100%}.featured-grid{gap:7px}.featured-card{padding:6px}.featured-card>.game-cover{height:117px}.featured-card strong{font-size:11px}.featured-card small{font-size:10px}.featured-card .status,.featured-card .detail-button{font-size:9px;padding:6px 4px}.genres-panel .genre-row{width:47%}.highlights-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.highlight-card .game-cover{height:130px}.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.catalog-card .game-cover{height:132px}.section-row h2{font-size:20px}.details-grid{grid-template-columns:1fr;gap:25px}.details-poster .game-cover{min-height:340px}.game-facts div{grid-template-columns:125px 1fr}.footer-row{flex-direction:column;text-align:center;gap:18px}.catalog-topline h2{font-size:38px}}
+
+/* Footer: a fejlesztő neve jobb oldalt, a technológiák alatt. */
+.footer-meta{text-align:right}.footer-meta .designer-signature{display:block;color:#f4a63d;font-weight:800;letter-spacing:.045em;font-size:12px;margin-top:7px}.footer-meta .cover-credit{display:block;color:#8197a9;font-size:10px;margin-top:7px}.footer-meta .cover-credit a{color:#8abced;text-decoration:underline;text-underline-offset:2px}@media(max-width:610px){.footer-meta{text-align:center;white-space:normal}}
+
+
+/* 8. lépés – helyben kirajzolt, saját retro borítóhelyettesítő grafikák */
+.generated-art{--art-accent:#f9c66c;--art-glow:#4876bb;--art-deep:#111a35;
+    background:radial-gradient(ellipse at 68% 35%,color-mix(in srgb,var(--art-glow),transparent 30%),transparent 67%),
+    linear-gradient(155deg,var(--art-deep),#08111c 90%);
+    position:relative;display:block;border:1px solid #4b6980;isolation:isolate}
+.generated-art:before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:repeating-linear-gradient(0deg,transparent 0 9px,#dcefff0a 10px 11px),
+    linear-gradient(125deg,#ffffff16,transparent 35%,#0008 95%);z-index:0}
+.generated-art:after{content:"";position:absolute;inset:auto -10% -65% -10%;height:120%;
+    border-radius:50% 50% 0 0;border-top:1px solid #ffffff1e;box-shadow:0 -20px 75px #0005;pointer-events:none;transform:rotate(var(--art-tilt));z-index:0}
+.generated-art .art-topline{position:absolute;top:7%;left:8%;right:8%;z-index:2;display:flex;justify-content:space-between;
+    font-family:'Chakra Petch',Arial,sans-serif;letter-spacing:.11em;font-weight:700;color:#ffffffb5;
+    font-size:clamp(4px,.5vw,8px)}
+.generated-art .art-halo{position:absolute;z-index:1;top:13%;left:12%;width:76%;aspect-ratio:1;
+    border-radius:50%;background:radial-gradient(circle,#f8ffff13 0 19%,#ffffff09 20% 24%,transparent 25% 49%,#ffffff26 50% 51%,transparent 52%);
+    border:1px solid #ffffff26;transform:rotate(var(--art-tilt));filter:drop-shadow(0 1px 9px var(--art-glow))}
+.generated-art .art-symbol{position:absolute;top:18%;left:23%;width:54%;aspect-ratio:1;z-index:1;
+    color:var(--art-accent);filter:drop-shadow(0 0 8px var(--art-glow)) drop-shadow(2px 8px 2px #0007);
+    transform:rotate(var(--art-tilt));display:grid;place-items:center}
+.generated-art .art-symbol svg{display:block;width:100%;height:100%;max-height:180px}
+.generated-art .art-bottom{position:absolute;bottom:0;left:0;right:0;z-index:3;padding:12px 8px 8px;
+    display:flex;flex-direction:column;align-items:flex-start;gap:5px;
+    background:linear-gradient(0deg,#06111cfb,#06111ccc 72%,transparent 100%)}
+.generated-art .cover-type{display:inline-block;font-size:clamp(7px,.75vw,10px);font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--art-accent)}
+.generated-art .cover-title{padding:0!important;font-size:clamp(12px,1.17vw,18px);font-weight:900;letter-spacing:.015em;line-height:1.12;
+    display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:100%;text-shadow:0 2px 4px #000}
+.generated-art .cover-tag{padding:0!important;font-size:clamp(6px,.5vw,8px);color:#dce7ee;letter-spacing:.11em}
+.art-racing{--art-accent:#ffbb69;--art-glow:#e26a2c;--art-deep:#35223a}
+.art-fps{--art-accent:#8de7ff;--art-glow:#146ca7;--art-deep:#182d3a}
+.art-strategy{--art-accent:#e6cf8a;--art-glow:#918058;--art-deep:#393624}
+.art-rpg{--art-accent:#cba5ff;--art-glow:#8557bb;--art-deep:#2f1a4a}
+.art-simulation{--art-accent:#85e9c5;--art-glow:#268b79;--art-deep:#173b40}
+.art-sport{--art-accent:#a8f7aa;--art-glow:#459a42;--art-deep:#183a2c}
+.art-puzzle{--art-accent:#ffe0a0;--art-glow:#d48324;--art-deep:#403031}
+.art-platform{--art-accent:#fab1cf;--art-glow:#bc4e80;--art-deep:#342143}
+.art-adventure{--art-accent:#fddf85;--art-glow:#c78b45;--art-deep:#423035}
+.art-action{--art-accent:#ffa6ad;--art-glow:#c74758;--art-deep:#3e1f33}
+.art-classic{--art-accent:#9dcaf9;--art-glow:#5675a2;--art-deep:#1c2d46}
+.details-poster .generated-art{min-height:470px}
+.details-poster .generated-art .art-symbol{top:15%;left:21%;width:58%}
+.details-poster .generated-art .cover-title{font-size:clamp(22px,3vw,38px)}
+.details-poster .generated-art .cover-type{font-size:14px}
+.details-poster .generated-art .art-bottom{padding:28px 23px 20px;gap:10px}
+.details-poster .generated-art .cover-tag{font-size:11px}
+.teaser .generated-art .art-symbol{top:5%;left:33%;width:42%}
+.teaser .generated-art .cover-type,.teaser .generated-art .cover-tag{display:none}
+.teaser .generated-art .cover-title{font-size:9px}
+.teaser .generated-art .art-bottom{padding:3px 5px}
+.site-footer .footer-center{max-width:600px;line-height:1.55}
+.site-footer .footer-center small{font-size:11px}
+.site-footer .footer-meta{min-width:145px}
+.site-footer .cover-credit{white-space:normal}
+@media(max-width:610px){.generated-art .art-symbol{top:16%;left:18%;width:64%}.generated-art .cover-title{font-size:11px}.generated-art .cover-type{font-size:7px}.generated-art .cover-tag{font-size:6px}.generated-art .art-bottom{padding:8px 6px 6px}.footer-row .footer-meta{text-align:center}}
+
+/* RETRO JÁTÉK KÖLCSÖNZŐ – zöld/cyber téma (2026.10.23.)
+   Csak a megjelenést módosítja, az adatbázist és a Laravel működését nem. */
+:root{
+    --orange:#4df5a5;
+    --blue:#23d69a;
+    --border:#25524e;
+}
+body{
+    background:linear-gradient(180deg,#07131a 0%,#081a21 48%,#061319 100%);
+}
+.site-header{
+    background:#061319;
+    border-bottom-color:#26574b;
+}
+.brand b, .footer-row em, .hero h1 span, .section-kicker, .orange-dot{
+    color:#4df5a5;
+}
+.hero h1 span{
+    text-shadow:0 5px 5px #001710,0 0 19px #35df9866;
+}
+.hero{
+    background:linear-gradient(90deg,#07161c,#11272a);
+}
+.hero:after{
+    background:linear-gradient(90deg,#06131af5 0%,#06131ae9 25%,#06131a9c 47%,#06131a00 73%),
+               linear-gradient(0deg,#06171c55,transparent 35%);
+}
+.btn-blue{
+    color:#06241b;
+    background:linear-gradient(180deg,#65ffc1,#24ca91);
+    border-color:#80ffd1;
+    box-shadow:0 0 18px #31eca34d;
+}
+.btn-blue:hover{
+    background:linear-gradient(180deg,#84ffd0,#36e4a7);
+    box-shadow:0 0 23px #32e6a672;
+}
+.btn-outline{
+    background:#081d21e6;
+    border-color:#42856d;
+}
+.btn-outline:hover{
+    border-color:#6af5af;
+}
+.nav-link:hover, .genre-row:hover .genre-name, .teaser:hover strong{
+    color:#70ffc3;
+    border-color:#39e5a1;
+}
+.panel-heading>a, .section-row>a, .back-link{
+    color:#59ebaa;
+}
+.search-input{
+    background:#10252c;
+    border-color:#35625d;
+}
+.search-input:focus-within{
+    border-color:#44f3ad;
+    box-shadow:0 0 0 2px #43e9a526;
+}
+.search-icon{
+    color:#84eec1;
+}
+.select-field select{
+    border-color:#54887e;
+}
+.panel{
+    background:linear-gradient(145deg,#10272c,#0b1a23);
+    border-color:#244d49;
+}
+.featured-card,.highlight-card,.catalog-card{
+    border-color:#2b5351;
+}
+.featured-card:hover,.highlight-card:hover,.catalog-card:hover{
+    border-color:#52dba3;
+    box-shadow:0 0 15px #40e7a11e;
+}
+.detail-button{
+    border-color:#386f67;
+}
+.detail-button:hover{
+    color:#69ffc2;
+    border-color:#5be5a5;
+}
+.catalog-section{
+    border-top-color:#2d5d56;
+}
+.site-footer{
+    background:#06171b;
+    border-top-color:#2c6151;
+}
+.footer-meta .designer-signature{
+    color:#51f5ab;
+}
+@media(max-width:610px){
+    .hero:after{
+        background:linear-gradient(90deg,#06151cf0,#06151cba 60%,#06151c78);
+    }
+}
+
+
+/* ==================================================================
+   10. lepes – zold neon bemutatkozo szekcio, a regi PC-s hatterrel.
+   Csak a kezdolapi .cyber-hero osztalyt erinti.
+   A public/images/retro-hero.jpg kepet NEM csereli le.
+   ================================================================== */
+.hero.cyber-hero {
+    min-height: 525px;
+    background: #061318;
+}
+.hero.cyber-hero .hero-photo {
+    width: 100%;
+    background-image: url('../images/retro-hero.jpg');
+    background-position: center 55%;
+    background-size: cover;
+    opacity: 1;
+}
+.hero.cyber-hero::after {
+    background:
+        linear-gradient(90deg, rgba(3,14,19,.95) 0%, rgba(3,16,20,.85) 26%, rgba(3,16,20,.54) 46%, rgba(3,16,20,.13) 77%, rgba(3,16,20,.04) 100%),
+        linear-gradient(0deg, rgba(3,15,20,.20), transparent 32%);
+}
+.hero.cyber-hero .hero-inner {
+    min-height: 525px;
+}
+.hero.cyber-hero .hero-content {
+    max-width: 760px;
+    width: 100%;
+    padding: 62px 0 56px;
+}
+.hero.cyber-hero .hero-badge {
+    display: block;
+    font-size: 11px;
+    letter-spacing: .21em;
+    color: #a0ffdb;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+.hero.cyber-hero h1.cyber-title {
+    margin: 0 0 16px;
+    text-transform: none;
+    letter-spacing: -.012em;
+    line-height: .96;
+    font-family: 'Chakra Petch', Arial, sans-serif;
+    font-size: clamp(43px, 5.4vw, 78px);
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+.hero.cyber-hero h1.cyber-title span {
+    display: block;
+}
+.hero.cyber-hero h1.cyber-title .cyber-title-white {
+    color: #f6fbff;
+    text-shadow: 0 3px 20px rgba(0,0,0,.65), 0 0 12px rgba(255,255,255,.15);
+}
+.hero.cyber-hero h1.cyber-title .cyber-title-green {
+    color: #49f5a3;
+    text-shadow: 0 0 19px rgba(48,245,155,.57), 0 0 39px rgba(25,218,135,.24), 0 3px 7px #021a13;
+}
+.hero.cyber-hero p.cyber-tagline {
+    max-width: 680px;
+    color: #ebfff7;
+    font-size: clamp(15px,1.6vw,21px);
+    font-weight: 700;
+    line-height: 1.45;
+    margin: 0 0 31px;
+    text-shadow: 0 2px 6px rgba(0,0,0,.7);
+}
+.hero.cyber-hero .cyber-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 32px;
+    align-items: center;
+}
+.hero.cyber-hero .cyber-feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 140px;
+}
+.hero.cyber-hero .cyber-feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    border: 2px solid #56f2b0;
+    border-radius: 50%;
+    color: #55f7ad;
+    font-size: 22px;
+    text-shadow: 0 0 14px #44e8aa;
+    box-shadow: 0 0 10px rgba(67,240,164,.12);
+}
+.hero.cyber-hero .cyber-feature strong,
+.hero.cyber-hero .cyber-feature small {
+    display: block;
+    text-shadow: 0 2px 4px rgba(0,0,0,.75);
+}
+.hero.cyber-hero .cyber-feature strong {
+    font-weight: 800;
+    font-size: 15px;
+    color: #fff;
+}
+.hero.cyber-hero .cyber-feature small {
+    font-size: 11px;
+    margin-top: 3px;
+    color: #c5d8d5;
+}
+.hero.cyber-hero .cyber-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 0;
+}
+.hero.cyber-hero .btn-cyber-primary,
+.hero.cyber-hero .btn-cyber-secondary {
+    min-height: 49px;
+    padding: 13px 23px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 14px;
+}
+.hero.cyber-hero .btn-cyber-primary {
+    background: linear-gradient(135deg,#60f9b2,#29d69b);
+    color: #08251b;
+    border: 1px solid #82ffd0;
+    box-shadow: 0 0 20px rgba(42,244,153,.20);
+}
+.hero.cyber-hero .btn-cyber-secondary {
+    color: #f1fff9;
+    background: rgba(4,23,23,.58);
+    border: 1px solid rgba(139,255,210,.54);
+    box-shadow: none;
+}
+.hero.cyber-hero .btn-cyber-primary:hover,
+.hero.cyber-hero .btn-cyber-secondary:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+}
+.hero.cyber-hero a:focus-visible {
+    outline: 3px solid #b8ffe1;
+    outline-offset: 3px;
+}
+.cyber-how {
+    scroll-margin-top: 20px;
+    margin: 24px 0 30px;
+    padding: 22px 26px;
+    border-color: rgba(83,239,177,.34);
+}
+.cyber-how h2 {margin: 0 0 9px; color: #62f0b2; font-size: 20px;}
+.cyber-how p {margin: 6px 0 0; line-height: 1.7; color: #d4e5e3;}
+.cyber-how .cyber-how-note {color: #9cc2b6; font-size: 12px;}
+@media (max-width: 900px) {
+    .hero.cyber-hero, .hero.cyber-hero .hero-inner {min-height: 495px;}
+    .hero.cyber-hero .hero-content {max-width: 690px; padding: 54px 0;}
+    .hero.cyber-hero .hero-photo {background-position: 60% center;}
+    .hero.cyber-hero .cyber-features {gap: 16px;}
+    .hero.cyber-hero::after {background: linear-gradient(90deg,rgba(3,14,19,.96),rgba(3,16,20,.8) 50%,rgba(3,16,20,.22));}
+}
+@media (max-width: 610px) {
+    .hero.cyber-hero, .hero.cyber-hero .hero-inner {min-height: auto;}
+    .hero.cyber-hero .hero-content {padding: 45px 0 38px;}
+    .hero.cyber-hero .hero-badge {font-size: 9px; letter-spacing: .14em;}
+    .hero.cyber-hero h1.cyber-title {font-size: clamp(38px,9vw,59px); line-height: 1.05;}
+    .hero.cyber-hero p.cyber-tagline {margin-bottom: 23px;}
+    .hero.cyber-hero .cyber-features {gap: 13px 16px; margin-bottom: 22px;}
+    .hero.cyber-hero .cyber-feature {min-width: 135px;}
+    .hero.cyber-hero .cyber-feature strong {font-size: 13px;}
+    .hero.cyber-hero .cyber-feature small {font-size: 10px;}
+    .hero.cyber-hero .hero-photo {background-position: 67% center; opacity: .88;}
+    .hero.cyber-hero::after {background: linear-gradient(90deg,rgba(2,13,18,.95),rgba(2,13,18,.73));}
+    .hero.cyber-hero .btn-cyber-primary, .hero.cyber-hero .btn-cyber-secondary {padding: 12px 14px; font-size: 12px; min-height: 43px;}
+    .cyber-how {padding: 17px;}
+}

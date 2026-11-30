@@ -1,0 +1,15 @@
+
+/* Kizárólag a Profilom oldal 16. lépésének űrlapjaihoz. */
+.retro-settings { scroll-margin-top: 100px; }
+.retro-settings-form { display: grid; gap: 11px; max-width: 690px; }
+.retro-settings-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap: 16px; }
+.retro-settings-form label { display:block; margin: 9px 0 0; color:#bdfbe0; font-weight:650; }
+.retro-settings-form input { box-sizing:border-box; width:100%; min-width:0; padding:13px 14px; font:inherit; border-radius:10px; border:1px solid #367666; background:#071d24; color:#f1fff7; }
+.retro-settings-form input:focus-visible { outline:2px solid #55ffc1; outline-offset:2px; }
+.retro-settings-form button { justify-self:start; margin-top: 7px; cursor:pointer; }
+.retro-settings-error { padding:11px 14px; border:1px solid #e78e8e; background:#3a2229; color:#ffe1df; border-radius:9px; margin-bottom:12px; }
+.retro-delete-panel { border:1px solid #994e57; background:linear-gradient(155deg,rgba(79,20,29,.24),rgba(7,27,32,.6)); border-radius:14px; padding:20px; }
+.retro-delete-panel h2 { color:#ffc4ba; }
+.retro-delete-button { padding:12px 17px; color:#fff6f4; background:#903743; border:1px solid #e18e96; border-radius:10px; font-weight:750; }
+.retro-delete-button:hover { background:#ac4653; }
+@media(max-width:680px) { .retro-settings-grid { grid-template-columns:1fr; } .retro-settings-form button { width:100%; } }

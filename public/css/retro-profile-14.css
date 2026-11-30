@@ -1,0 +1,13 @@
+/* 14. lépés: kizárólag a profil és az üzenetküldés kiegészítő stílusai. */
+.retro-profile-data{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:28px 0}
+.retro-profile-data>div{background:#0a3032;border:1px solid #2b7562;border-radius:12px;padding:18px;min-width:0}
+.retro-profile-data span{display:block;color:#9ed7bd;font-size:12px;letter-spacing:.05em;margin-bottom:7px}
+.retro-profile-data strong{display:block;color:#ebfff7;overflow-wrap:anywhere}
+.retro-profile-section{padding-top:25px;border-top:1px solid #2b6457;margin:32px 0}
+.retro-profile-section h2{font-size:clamp(21px,3vw,27px);color:#65ffc1;margin:0 0 12px}
+.retro-profile-section p{margin:12px 0}
+.profile-page .account-card textarea{display:block;box-sizing:border-box;width:100%;min-height:135px;resize:vertical;border:1px solid #47776d;border-radius:10px;background:#071a23;color:#fff;padding:14px;font:inherit}
+.profile-page .account-card textarea:focus{outline:2px solid #51f5ac;outline-offset:1px}
+.retro-char-note{font-size:12px;color:#a8cdbd}
+.retro-send-button{cursor:pointer;margin-top:8px;border:0;padding:13px 21px}
+@media(max-width:640px){.retro-profile-data{grid-template-columns:1fr}}

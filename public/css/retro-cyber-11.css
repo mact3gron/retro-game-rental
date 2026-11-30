@@ -1,0 +1,151 @@
+/* RETRO JÁTÉK KÖLCSÖNZŐ — 11. lépés: teljes neonzöld, reszponzív arculat.
+   A meglévő retro.css UTÁN töltődik be. NEM cseréli a lampás háttérképet.
+   A .hero-photo háttérben lévő kép: /images/retro-hero.jpg */
+:root {
+  --bg: #06151a;
+  --panel: #0c2529;
+  --border: #285751;
+  --blue: #35dfa0;
+  --orange: #4df5a5;
+  --green: #42f4a4;
+  --text: #ecfff7;
+  --muted: #accdc7;
+}
+html { scroll-padding-top: 98px; }
+body { background: linear-gradient(180deg,#061319 0%,#071a1f 50%,#061217 100%); overflow-x: clip; }
+
+/* Fejléc – a referencia sötét üveges neonzöld menüje */
+.site-header.retro-cyber-header {
+  background: rgba(3, 18, 18, .96);
+  border-bottom: 1px solid rgba(70,245,163,.23);
+  box-shadow: 0 5px 28px rgba(0,0,0,.32);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  position: relative;
+  z-index: 8;
+}
+.retro-cyber-nav { min-height: 77px; gap: 17px; }
+.cyber-brand { color: #dffef2; font-size: clamp(18px, 1.65vw, 25px); gap: 10px; letter-spacing: -.02em; }
+.cyber-brand .brand-mark { color: #44f5a5; filter: drop-shadow(0 0 9px rgba(56,247,160,.38)); line-height: 0; display: inline-flex; }
+.cyber-brand b { color: #42f5a5; }
+.cyber-site-nav { align-self: center; margin-left: auto; gap: 5px; min-width: 0; }
+.cyber-site-nav .nav-link {
+  gap: 7px; border: 1px solid transparent; border-bottom: 1px solid transparent;
+  min-height: 40px; padding: 0 12px; border-radius: 10px; font-size: 13px;
+  color: #c4e7db; font-weight: 700; transition: background .2s,border-color .2s,color .2s;
+}
+.cyber-site-nav .nav-link:hover, .cyber-site-nav .nav-link.active {
+  color: #56f6ae; background: #0c2e28bb; border-color: rgba(79,248,175,.16);
+  text-shadow: 0 0 10px rgba(69,245,165,.16);
+}
+.cyber-account { align-items: center; margin-left: 0; gap: 10px; }
+.header-search { display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; color: #d7f7ec; border-radius: 10px; }
+.header-search:hover { color: #55fac0; background: #12382f; }
+.cyber-account .btn { min-height: 41px; padding: 10px 16px; border-radius: 10px; font-size: 12px; }
+.cyber-account .cyber-login { background: transparent; border: 1px solid #347c64; color: #d7f4e9; opacity: .9; }
+.cyber-account .cyber-register { background: linear-gradient(135deg, #59edac, #23bb87); border-color: #7cf4c1; color: #052d1e; opacity: .84; box-shadow: 0 0 18px #29de9745; }
+
+/* Hero – végig látszik a lampás háttér fontos jobb oldala.
+   Desktopon a teljes fotó magasságra illeszkedik, nem nagyítjuk túl és
+   nem vágjuk le a képernyő és a papírfecni szélét a cover tulnagyitással. */
+.hero.cyber-hero { min-height: 590px; background: #041317; }
+.hero.cyber-hero .hero-inner { min-height: 590px; align-items: center; }
+.hero.cyber-hero .hero-photo {
+  width: 100%; inset: 0; right: 0; position: absolute;
+  background-image: url('../images/retro-hero.jpg');
+  background-repeat: no-repeat;
+  background-size: auto 100%;
+  background-position: right center;
+  opacity: 1;
+}
+.hero.cyber-hero::after {
+  background:
+    linear-gradient(90deg,#031217 0%, rgba(3,18,23,.98) 20%, rgba(3,18,23,.79) 37%, rgba(3,18,23,.18) 65%, rgba(3,18,23,0) 100%),
+    linear-gradient(0deg,rgba(4,18,20,.35),transparent 27%);
+}
+.hero.cyber-hero .hero-content { max-width: 690px; width: min(100%,690px); padding: 60px 0 66px; }
+.hero.cyber-hero .hero-badge { letter-spacing: .22em; color: #94facf; font-size: 11px; margin-bottom: 20px; }
+.hero.cyber-hero h1.cyber-title {
+  font-size: clamp(51px, 5vw, 83px); line-height: .99;
+  letter-spacing: -.035em; margin-bottom: 24px;
+  overflow-wrap: normal; word-break: normal;
+}
+.hero.cyber-hero h1.cyber-title .cyber-title-white { color: #f7fffd; }
+.hero.cyber-hero h1.cyber-title .cyber-title-green {
+  color: #4bf5a5; text-shadow: 0 0 17px rgba(57,255,158,.4),0 0 40px rgba(41,234,144,.19);
+}
+.hero.cyber-hero p.cyber-tagline { font-size: clamp(16px, 1.28vw, 20px); color: #e6fff6; line-height: 1.55; margin-bottom: 33px; }
+.hero.cyber-hero .cyber-features { gap: 22px; margin-bottom: 30px; }
+.hero.cyber-hero .cyber-feature { min-width: 150px; }
+.hero.cyber-hero .cyber-feature-icon { height: 40px; width: 40px; flex-basis: 40px; border-color: #50f6ae; color: #58f4b1; }
+.hero.cyber-hero .cyber-feature strong { font-size: 16px; }
+.hero.cyber-hero .cyber-feature small { font-size: 12px; }
+.hero.cyber-hero .btn-cyber-primary,
+.hero.cyber-hero .btn-cyber-secondary { border-radius: 11px; padding: 13px 21px; min-height: 49px; }
+.hero.cyber-hero .btn-cyber-primary { background: linear-gradient(135deg,#65ffba,#28d899); color: #06281b; }
+.hero.cyber-hero .btn-cyber-secondary { border-color: #397d65; background: rgba(3,22,20,.77); color: #eafff5; }
+
+/* Katalógus: referencia konzisztens zöld tónusai */
+.homepage-body { padding-top: 24px; }
+.search-panel { gap: 14px; }
+.search-input { background: #0e292f; border-color: #326c61; border-radius: 10px; }
+.search-input:focus-within { border-color:#54f5b0; box-shadow: 0 0 0 3px #4bf5a52c; }
+.panel { background: linear-gradient(150deg,#10292d,#0a1b25); border-color: #29544d; border-radius: 12px; }
+.featured-card,.highlight-card,.catalog-card { border-color:#2d5955; border-radius: 10px; }
+.featured-card:hover,.highlight-card:hover,.catalog-card:hover { border-color:#4ce8a5; }
+.detail-button { border-color: #3b706a; }
+.btn-blue { color:#08271a; background:linear-gradient(135deg,#61fbb6,#25d596); border-color:#7bf5c6; }
+.site-footer { background: #041416; border-color: #235348; }
+.footer-meta .designer-signature { color:#4ff4ac; }
+
+/* Kisebb laptop, tablet */
+@media (max-width: 1180px) {
+  .retro-cyber-nav { gap: 8px; }
+  .cyber-brand { font-size: 18px; }
+  .cyber-site-nav { gap: 0; }
+  .cyber-site-nav .nav-link { padding: 0 8px; font-size: 12px; }
+  .cyber-account .cyber-register { display:none; }
+  .hero.cyber-hero .hero-content { max-width: 595px; }
+  .hero.cyber-hero h1.cyber-title { font-size: clamp(48px,6vw,69px); }
+}
+@media (max-width: 920px) {
+  .retro-cyber-nav { padding: 12px 0; row-gap: 10px; flex-wrap:wrap; }
+  .cyber-site-nav { order:3; flex: 1 0 100%; width:100%; justify-content:center; }
+  .cyber-site-nav .nav-link { min-height:39px; }
+  .cyber-account { margin-left:auto; }
+  .hero.cyber-hero,.hero.cyber-hero .hero-inner { min-height:565px; }
+  .hero.cyber-hero .hero-content { max-width: 585px; padding: 55px 0; }
+  .hero.cyber-hero .hero-photo { background-size: auto 100%; background-position:right center; }
+  .hero.cyber-hero::after { background:linear-gradient(90deg,#041319f9 0%,#041319db 44%,#0413194d 85%,transparent); }
+}
+@media (max-width: 640px) {
+  .wrap { width:calc(100% - 32px); }
+  .retro-cyber-nav { gap: 8px; }
+  .cyber-brand { font-size: clamp(15px,4vw,19px); white-space: normal; }
+  .cyber-brand .brand-mark svg { width:32px; height:25px; }
+  .cyber-account { margin-left:auto; }
+  .cyber-account .cyber-login { font-size:11px; padding:7px 10px; }
+  .cyber-account .header-search { width:33px; }
+  .cyber-site-nav { justify-content:flex-start; flex-wrap:nowrap; overflow-x:auto; gap:4px; scrollbar-width:thin; }
+  .cyber-site-nav .nav-link { flex: 0 0 auto; font-size:11px; padding:0 10px; }
+  .hero.cyber-hero,.hero.cyber-hero .hero-inner { min-height:unset; }
+  .hero.cyber-hero .hero-photo { background-size:auto 100%; background-position: 67% center; opacity:.8; }
+  .hero.cyber-hero::after { background:linear-gradient(90deg,#041419f5,#041419dc 68%,#041419a6); }
+  .hero.cyber-hero .hero-content { max-width:100%; padding:55px 0 42px; }
+  .hero.cyber-hero .hero-badge { font-size: 9px; }
+  .hero.cyber-hero h1.cyber-title { font-size: clamp(38px,8.6vw,57px); line-height:1.05; margin-bottom:20px; }
+  .hero.cyber-hero p.cyber-tagline { font-size:15px; margin-bottom:25px; }
+  .hero.cyber-hero .cyber-features { gap: 14px; margin-bottom:26px; }
+  .hero.cyber-hero .cyber-feature { min-width: 140px; }
+  .hero.cyber-hero .cyber-feature strong { font-size:13px; }
+  .hero.cyber-hero .cyber-feature small { font-size:10px; }
+  .hero.cyber-hero .btn-cyber-primary,.hero.cyber-hero .btn-cyber-secondary { font-size:12px; padding:10px 12px; min-height:43px; }
+  .homepage-body { padding-top: 17px; }
+}
+@media (max-width: 390px) {
+  .cyber-account .cyber-login { display:none; }
+  .hero.cyber-hero h1.cyber-title { font-size: clamp(34px,9.6vw,43px); }
+  .hero.cyber-hero .cyber-feature { min-width: 115px; }
+  .hero.cyber-hero .cyber-features { gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after {scroll-behavior:auto!important;transition:none!important;} }

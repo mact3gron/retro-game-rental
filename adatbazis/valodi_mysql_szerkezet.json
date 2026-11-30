@@ -1,0 +1,1046 @@
+{
+    "source": "MySQL information_schema – csak szerkezet, személyes adatok nélkül",
+    "database": "retro_jatek_kolcsonzo",
+    "generated_at": "2026-10-24T11:49:09+00:00",
+    "tables": {
+        "cache": [
+            {
+                "name": "key",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "value",
+                "type": "mediumtext",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "expiration",
+                "type": "int(11)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            }
+        ],
+        "cache_locks": [
+            {
+                "name": "key",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "owner",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "expiration",
+                "type": "int(11)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            }
+        ],
+        "failed_jobs": [
+            {
+                "name": "id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": "auto_increment"
+            },
+            {
+                "name": "uuid",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "UNI",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "connection",
+                "type": "text",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "queue",
+                "type": "text",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "payload",
+                "type": "longtext",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "exception",
+                "type": "longtext",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "failed_at",
+                "type": "timestamp",
+                "nullable": false,
+                "key": "",
+                "default": "current_timestamp()",
+                "extra": ""
+            }
+        ],
+        "games": [
+            {
+                "name": "id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": "auto_increment"
+            },
+            {
+                "name": "title",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "genre",
+                "type": "varchar(255)",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "platform",
+                "type": "varchar(255)",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "release_year",
+                "type": "smallint(5) unsigned",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "publisher",
+                "type": "varchar(255)",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "description",
+                "type": "text",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "minimum_requirements",
+                "type": "text",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "cover_image",
+                "type": "varchar(255)",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "is_available",
+                "type": "tinyint(1)",
+                "nullable": false,
+                "key": "",
+                "default": "1",
+                "extra": ""
+            },
+            {
+                "name": "created_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "updated_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            }
+        ],
+        "jobs": [
+            {
+                "name": "id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": "auto_increment"
+            },
+            {
+                "name": "queue",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "MUL",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "payload",
+                "type": "longtext",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "attempts",
+                "type": "tinyint(3) unsigned",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "reserved_at",
+                "type": "int(10) unsigned",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "available_at",
+                "type": "int(10) unsigned",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "created_at",
+                "type": "int(10) unsigned",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            }
+        ],
+        "job_batches": [
+            {
+                "name": "id",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "name",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "total_jobs",
+                "type": "int(11)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "pending_jobs",
+                "type": "int(11)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "failed_jobs",
+                "type": "int(11)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "failed_job_ids",
+                "type": "longtext",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "options",
+                "type": "mediumtext",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "cancelled_at",
+                "type": "int(11)",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "created_at",
+                "type": "int(11)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "finished_at",
+                "type": "int(11)",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            }
+        ],
+        "loans": [
+            {
+                "name": "id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": "auto_increment"
+            },
+            {
+                "name": "user_id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "MUL",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "game_id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "MUL",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "borrowed_at",
+                "type": "timestamp",
+                "nullable": false,
+                "key": "",
+                "default": "current_timestamp()",
+                "extra": "on update current_timestamp()"
+            },
+            {
+                "name": "returned_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "created_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "updated_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            }
+        ],
+        "messages": [
+            {
+                "name": "id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": "auto_increment"
+            },
+            {
+                "name": "user_id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "MUL",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "body",
+                "type": "text",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "created_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "updated_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "sender_role",
+                "type": "varchar(10)",
+                "nullable": false,
+                "key": "",
+                "default": "'user'",
+                "extra": ""
+            }
+        ],
+        "migrations": [
+            {
+                "name": "id",
+                "type": "int(10) unsigned",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": "auto_increment"
+            },
+            {
+                "name": "migration",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "batch",
+                "type": "int(11)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            }
+        ],
+        "password_reset_tokens": [
+            {
+                "name": "email",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "token",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "created_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            }
+        ],
+        "personal_access_tokens": [
+            {
+                "name": "id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": "auto_increment"
+            },
+            {
+                "name": "tokenable_type",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "MUL",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "tokenable_id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "name",
+                "type": "text",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "token",
+                "type": "varchar(64)",
+                "nullable": false,
+                "key": "UNI",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "abilities",
+                "type": "text",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "last_used_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "expires_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "MUL",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "created_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "updated_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            }
+        ],
+        "sessions": [
+            {
+                "name": "id",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "user_id",
+                "type": "bigint(20) unsigned",
+                "nullable": true,
+                "key": "MUL",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "ip_address",
+                "type": "varchar(45)",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "user_agent",
+                "type": "text",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "payload",
+                "type": "longtext",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "last_activity",
+                "type": "int(11)",
+                "nullable": false,
+                "key": "MUL",
+                "default": null,
+                "extra": ""
+            }
+        ],
+        "site_settings": [
+            {
+                "name": "id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": "auto_increment"
+            },
+            {
+                "name": "key",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "UNI",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "value",
+                "type": "varchar(500)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "created_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "updated_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            }
+        ],
+        "users": [
+            {
+                "name": "id",
+                "type": "bigint(20) unsigned",
+                "nullable": false,
+                "key": "PRI",
+                "default": null,
+                "extra": "auto_increment"
+            },
+            {
+                "name": "name",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "email",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "UNI",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "email_verified_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "password",
+                "type": "varchar(255)",
+                "nullable": false,
+                "key": "",
+                "default": null,
+                "extra": ""
+            },
+            {
+                "name": "remember_token",
+                "type": "varchar(100)",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "created_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "updated_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "is_admin",
+                "type": "tinyint(1)",
+                "nullable": false,
+                "key": "",
+                "default": "0",
+                "extra": ""
+            },
+            {
+                "name": "last_login_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "last_login_ip",
+                "type": "varchar(45)",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "last_seen_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            },
+            {
+                "name": "is_suspended",
+                "type": "tinyint(1)",
+                "nullable": false,
+                "key": "",
+                "default": "0",
+                "extra": ""
+            },
+            {
+                "name": "is_deleted",
+                "type": "tinyint(1)",
+                "nullable": false,
+                "key": "",
+                "default": "0",
+                "extra": ""
+            },
+            {
+                "name": "deleted_at",
+                "type": "timestamp",
+                "nullable": true,
+                "key": "",
+                "default": "NULL",
+                "extra": ""
+            }
+        ]
+    },
+    "foreign_keys": [
+        {
+            "table": "loans",
+            "column": "game_id",
+            "parent_table": "games",
+            "parent_column": "id",
+            "constraint": "loans_game_id_foreign"
+        },
+        {
+            "table": "loans",
+            "column": "user_id",
+            "parent_table": "users",
+            "parent_column": "id",
+            "constraint": "loans_user_id_foreign"
+        },
+        {
+            "table": "messages",
+            "column": "user_id",
+            "parent_table": "users",
+            "parent_column": "id",
+            "constraint": "messages_user_id_foreign"
+        }
+    ],
+    "indexes": [
+        {
+            "table": "cache",
+            "index": "PRIMARY",
+            "column": "key",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "cache_locks",
+            "index": "PRIMARY",
+            "column": "key",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "failed_jobs",
+            "index": "failed_jobs_uuid_unique",
+            "column": "uuid",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "failed_jobs",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "games",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "jobs",
+            "index": "jobs_queue_index",
+            "column": "queue",
+            "unique": false,
+            "position": 1
+        },
+        {
+            "table": "jobs",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "job_batches",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "loans",
+            "index": "loans_game_id_returned_at_index",
+            "column": "game_id",
+            "unique": false,
+            "position": 1
+        },
+        {
+            "table": "loans",
+            "index": "loans_game_id_returned_at_index",
+            "column": "returned_at",
+            "unique": false,
+            "position": 2
+        },
+        {
+            "table": "loans",
+            "index": "loans_user_id_returned_at_index",
+            "column": "user_id",
+            "unique": false,
+            "position": 1
+        },
+        {
+            "table": "loans",
+            "index": "loans_user_id_returned_at_index",
+            "column": "returned_at",
+            "unique": false,
+            "position": 2
+        },
+        {
+            "table": "loans",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "messages",
+            "index": "messages_user_id_created_at_index",
+            "column": "user_id",
+            "unique": false,
+            "position": 1
+        },
+        {
+            "table": "messages",
+            "index": "messages_user_id_created_at_index",
+            "column": "created_at",
+            "unique": false,
+            "position": 2
+        },
+        {
+            "table": "messages",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "migrations",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "password_reset_tokens",
+            "index": "PRIMARY",
+            "column": "email",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "personal_access_tokens",
+            "index": "personal_access_tokens_expires_at_index",
+            "column": "expires_at",
+            "unique": false,
+            "position": 1
+        },
+        {
+            "table": "personal_access_tokens",
+            "index": "personal_access_tokens_tokenable_type_tokenable_id_index",
+            "column": "tokenable_type",
+            "unique": false,
+            "position": 1
+        },
+        {
+            "table": "personal_access_tokens",
+            "index": "personal_access_tokens_tokenable_type_tokenable_id_index",
+            "column": "tokenable_id",
+            "unique": false,
+            "position": 2
+        },
+        {
+            "table": "personal_access_tokens",
+            "index": "personal_access_tokens_token_unique",
+            "column": "token",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "personal_access_tokens",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "sessions",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "sessions",
+            "index": "sessions_last_activity_index",
+            "column": "last_activity",
+            "unique": false,
+            "position": 1
+        },
+        {
+            "table": "sessions",
+            "index": "sessions_user_id_index",
+            "column": "user_id",
+            "unique": false,
+            "position": 1
+        },
+        {
+            "table": "site_settings",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "site_settings",
+            "index": "site_settings_key_unique",
+            "column": "key",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "users",
+            "index": "PRIMARY",
+            "column": "id",
+            "unique": true,
+            "position": 1
+        },
+        {
+            "table": "users",
+            "index": "users_email_unique",
+            "column": "email",
+            "unique": true,
+            "position": 1
+        }
+    ]
+}
