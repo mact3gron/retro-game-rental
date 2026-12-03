@@ -32,7 +32,9 @@
         <article style="padding:14px 0;border-bottom:1px solid #28594e">
             <strong>{{ $item->sender_role === 'admin' ? 'Adminisztrátor' : $user->name }}</strong>
             <small style="margin-left:12px">{{ \Carbon\Carbon::parse($item->created_at)->timezone('Europe/Budapest')->format('Y.m.d. H:i') }}</small>
-            <p style="white-space:pre-wrap;overflow-wrap:anywhere">{{ $item->body }}</p>
+            <div class="retro-formatted-message" style="overflow-wrap:anywhere">
+                {!! \Illuminate\Support\Str::markdown($item->body, ['html_input' => 'strip', 'allow_unsafe_links' => false]) !!}
+            </div>
         </article>
     @empty
         <p>Jelenleg nincs üzenet.</p>

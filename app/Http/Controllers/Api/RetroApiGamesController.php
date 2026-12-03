@@ -23,6 +23,8 @@ class RetroApiGamesController extends Controller
             'platform' => ['nullable', 'string', 'max:80'],
             'publisher' => ['nullable', 'string', 'max:80'],
             'year' => ['nullable', 'integer', 'between:1970,2100'],
+            'year_from' => ['nullable', 'integer', 'between:1970,2100'],
+            'year_to' => ['nullable', 'integer', 'between:1970,2100'],
             'status' => ['nullable', 'in:available,reserved,borrowed,inactive'],
             'sort' => ['nullable', 'in:id,title,genre,platform,year,status'],
             'direction' => ['nullable', 'in:asc,desc'],
@@ -47,6 +49,12 @@ class RetroApiGamesController extends Controller
         }
         if (isset($filters['year'])) {
             $query->where('release_year', (int) $filters['year']);
+        }
+        if (isset($filters['year_from'])) {
+            $query->where('release_year', '>=', (int) $filters['year_from']);
+        }
+        if (isset($filters['year_to'])) {
+            $query->where('release_year', '<=', (int) $filters['year_to']);
         }
 
         // Az állapotot ugyanazokból a tényekből számoljuk, mint a RetroInventory::statuses.

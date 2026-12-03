@@ -101,7 +101,9 @@
                 <article class="retro-message-card">
                     <div><strong>{{ $item->sender_role === 'admin' ? 'Adminisztrátor' : 'Te' }}</strong>
                     <small style="margin-left:12px">{{ \Carbon\Carbon::parse($item->created_at)->timezone('Europe/Budapest')->format('Y.m.d. H:i') }}</small></div>
-                    <p style="white-space:pre-wrap;overflow-wrap:anywhere">{{ $item->body }}</p>
+                    <div class="retro-formatted-message" style="overflow-wrap:anywhere">
+                {!! \Illuminate\Support\Str::markdown($item->body, ['html_input' => 'strip', 'allow_unsafe_links' => false]) !!}
+            </div>
                 </article>
             @empty
                 <p>Jelenleg nincs üzeneted.</p>
