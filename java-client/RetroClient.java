@@ -8,7 +8,6 @@ import javax.swing.text.StyledDocument;
 import javax.swing.table.DefaultTableCellRenderer;
 import javax.swing.table.DefaultTableModel;
 import javax.swing.table.TableRowSorter;
-import javax.swing.RowFilter;
 import javax.swing.event.DocumentEvent;
 import javax.swing.event.ListSelectionEvent;
 import javax.swing.event.DocumentListener;
@@ -2012,9 +2011,8 @@ public final class RetroClient extends JFrame {
     }
 
     private static String compactPlayerDate(Object raw) {
-        if (raw == null || str(raw).isBlank()) return "—";
-        String formatted = friendlyTableValue("created_at", raw);
-        return formatted.length() > 17 ? formatted.substring(0, 17) : formatted;
+    if (raw == null || str(raw).isBlank()) return "—";
+    return friendlyTableValue("created_at", raw);
     }
 
     /** Élénk monogramos avatar, enyhe neon ragyogással. */
@@ -2287,7 +2285,7 @@ public final class RetroClient extends JFrame {
                     @Override public void paint(Graphics graphics) {
                         graphics.setColor(CARD);
                         graphics.fillRect(0, 0, getWidth(), getHeight());
-                        // A lekerekített kártyák között finom, keret nélküli elválasztás. 
+                        // A lekerekített kártyák között finom, keret nélküli elválasztás.
                     }
                 };
             }
