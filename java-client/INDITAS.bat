@@ -7,8 +7,8 @@ if errorlevel 1 (
  pause
  exit /b 1
 )
-echo RETRO CONTROL v2.4.0 - Keszitette: Farkas Tamas
-java -jar "RetroArcade-v2.4.0.jar"
+echo RETRO CONTROL v2.4.1 - Keszitette: Farkas Tamas
+java -jar "RetroArcade-v2.4.1.jar"
 if errorlevel 1 (
  echo A JAVA program nem indult el. Ellenorizd a hibauzenetet.
  pause

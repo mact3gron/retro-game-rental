@@ -3,9 +3,9 @@ Dim sh, fs, dir, jar, cmd
 Set sh = CreateObject("WScript.Shell")
 Set fs = CreateObject("Scripting.FileSystemObject")
 dir = fs.GetParentFolderName(WScript.ScriptFullName)
-jar = dir & "\RetroArcade-v2.4.0.jar"
+jar = dir & "\RetroArcade-v2.4.1.jar"
 If Not fs.FileExists(jar) Then
-  MsgBox "RetroArcade-v2.4.0.jar nem talalhato!", 16, "Retro Control"
+  MsgBox "RetroArcade-v2.4.1.jar nem talalhato!", 16, "Retro Control"
   WScript.Quit 1
 End If
 sh.CurrentDirectory = dir
