@@ -1,7 +1,7 @@
 # Retro Játék Kölcsönző
 
 **Laravel webalkalmazás · REST API · Java Swing asztali kliens · MySQL**  
-**Verzió:** 2.4.0
+**Verzió:** 2.4.1
 
 A Retro Játék Kölcsönző egy oktatási célú szoftverrendszer, amely régebbi PC-játékok nyilvántartását, keresését, foglalását és kölcsönzésük adminisztrációját támogatja. A felhasználók böngészőből érik el a katalógust, az adminisztráció pedig a webes felületen és a Java asztali kliensen keresztül végezhető.
 
